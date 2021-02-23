@@ -9,4 +9,4 @@
 |6| A user should be able share others' entries on their own profile | High | |
 |7| A user should be able to delete any entry | High | |
 |8| A user should be able edit their profile page | High | |
-|5| A user should be able favorite other entries | High | |
+|9| A user should be able favorite other entries | High | |
